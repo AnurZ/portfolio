@@ -75,14 +75,14 @@
   \href{mailto:anur.zjakic.dev@gmail.com}{anur.zjakic.dev@gmail.com} \\ \vspace{1pt}
   \href{https://anurz.github.io/portfolio/}{anurz.github.io/portfolio} \,|\,
   \href{https://github.com/AnurZ}{github.com/AnurZ} \,|\,
-  \href{https://www.linkedin.com/in/anur-zjaki%C4%87-0169a5309}{linkedin.com/in/anur-zjakić-0169a5309}
+  \href{https://www.linkedin.com/in/anurz}{linkedin.com/in/anurz}
 \end{center}
 \vspace{-6pt}
 
 %---------- EXPERIENCE ----------
 \section{Experience}
 \liststart
-  \cvheading{Lotus IT}{Jan 2026 -- Apr 2026}{Software Development Intern}{Mostar}
+  \cvheading{Lotus IT}{Jan 2026 -- May 2026}{Software Development Intern}{Mostar}
   \bulletstart
     \cvitem{Developed features for a headless CMS built as an application framework: widgets (e.g. TipTap rich-text editor, authentication, weather) talk to a Payload CMS service through a Java/Micronaut middleware of controllers, services and Payload adapters.}
     \cvitem{Took a feature at the morning meeting, built it during the day and demoed it in an afternoon review, then worked through feedback and change requests.}
@@ -100,14 +100,29 @@
 %---------- PROJECTS ----------
 \section{Projects}
 \liststart
+  \cvproject{\textbf{fbih-law-assistant}: RAG assistant for Bosnian labour law}
+            {\href{https://github.com/AnurZ/fbih-law-assistant}{github.com/AnurZ/fbih-law-assistant} \,|\, 2026}
+            {Python, FastAPI, PostgreSQL + pgvector, embeddings and re-ranking, Gemini, Docker, GitHub Actions}
+  \bulletstart
+    \cvitem{Built with an AI coding agent: answers everyday questions from the law as it stood on a chosen date, checks its citations and refuses off-topic questions.}
+    \cvitem{Includes automated tests and an evaluation that compares search methods on a set of test questions.}
+  \bulletend
+
+  \cvproject{\textbf{Mental health risk model}: machine learning course project}
+            {2026}
+            {Python, CDC BRFSS 2025 survey data}
+  \bulletstart
+    \cvitem{Building a binary classification model that estimates the risk of frequent mental distress from daily habits and sleep, developed with AI assistance: target definition, data cleaning, feature selection and engineering.}
+  \bulletend
+
   \cvproject{\textbf{GymLink}: gym \& personal-training platform (solo)}
             {\href{https://github.com/AnurZ/GymLink}{github.com/AnurZ/GymLink} \,|\, 2026}
             {.NET 10, ASP.NET Core, EF Core, SQL Server, RabbitMQ, SignalR, Stripe, Flutter, Docker, xUnit}
   \bulletstart
-    \cvitem{Built a clean-architecture ASP.NET Core API, a Flutter Android app for members and trainers, and a Flutter Windows app for gym and platform admins.}
+    \cvitem{Built with AI tools: a clean-architecture ASP.NET Core API, a Flutter Android app for members and trainers, and a Flutter Windows app for gym and platform admins.}
     \cvitem{Implemented a RabbitMQ transactional outbox and a background worker for notifications and password-reset email, with retries, idempotent processing and dead-letter queues.}
     \cvitem{Integrated Stripe Checkout (webhook + server-side session verification), real-time chat with SignalR, PDF reports, and an explainable hybrid recommendation engine.}
-    \cvitem{Wrote $\sim$120 xUnit tests (domain, application, API integration, architecture rules); the full stack starts with one \texttt{docker compose up}.}
+    \cvitem{Wrote $\sim$120 xUnit tests (domain, application, API integration, architecture rules); the full stack starts with one Docker command.}
   \bulletend
 
   \cvproject{\textbf{Biteflow}: multi-tenant restaurant management (team of 2)}
@@ -116,37 +131,29 @@
   \bulletstart
     \cvitem{Worked from an issue tracker with feature branches and pull requests on Azure DevOps; wrote about 70\% of the non-merge commits.}
     \cvitem{Built authentication end-to-end, moving from plain JWT to ASP.NET Core Identity + Duende IdentityServer (OIDC + PKCE) with Google sign-in and hCaptcha.}
-    \cvitem{Implemented restaurant onboarding with superadmin approval and tenant data isolation with EF Core global query filters.}
     \cvitem{Built the admin CRUD (staff, orders, inventory, table reservations), the waiter and kitchen screens with real-time order updates over SignalR, and the analytics dashboard.}
-    \cvitem{Closed authorization and ownership gaps in a security review, centralized the password policy, and added regression tests.}
   \bulletend
 
-  \cvproject{\textbf{GameShelf}: digital game store (solo)}
-            {\href{https://github.com/AnurZ/GameShelf}{github.com/AnurZ/GameShelf} \,|\, 2025}
-            {Angular 20, ASP.NET Core 9, EF Core, SQLite, JWT}
-  \bulletstart
-    \cvitem{Built a game store with JWT authentication, a coin wallet, discounts, reviews, purchase history, admin game management, and search, filtering, sorting and pagination.}
-  \bulletend
 \listend
 
 %---------- EDUCATION ----------
 \section{Education}
 \liststart
   \cvheading{Džemal Bijedić University of Mostar, Faculty of Information Technologies}{2023 -- 2027 (expected)}
-            {BSc in Software Engineering \,|\, GPA 8.0/10}{Mostar, Bosnia and Herzegovina}
+            {BSc in Software Engineering \,|\, GPA 8.15/10}{Mostar, Bosnia and Herzegovina}
 \listend
 
 %---------- SKILLS ----------
 \section{Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Languages}{: C\#, TypeScript, JavaScript, Dart, Java, SQL} \\
+    \textbf{Languages}{: C\#, TypeScript, JavaScript, Dart, Java, Python, SQL} \\
     \textbf{Backend}{: ASP.NET Core Web API, Entity Framework Core, ASP.NET Identity, JWT, Duende IdentityServer, MediatR, FluentValidation, SignalR, RabbitMQ} \\
     \textbf{Frontend \& mobile}{: Angular, RxJS, Angular Material, Flutter, Vue.js, Nuxt, HTML/CSS} \\
     \textbf{Databases}{: SQL Server, PostgreSQL, MySQL, SQLite} \\
     \textbf{DevOps \& tools}{: Docker, Azure, Azure DevOps Pipelines, GitHub Actions, Git, Swagger, Postman} \\
     \textbf{Practices}{: TDD, xUnit, integration testing, clean architecture, SOLID, REST API design, Agile/XP} \\
-    \textbf{Also}{: Payload CMS (headless CMS), AI-assisted development} \\
+    \textbf{Also}{: Payload CMS (headless CMS), AI coding agents} \\
     \textbf{Spoken languages}{: Bosnian, English} \quad
     \textbf{Interests}{: weightlifting, building computers, long-distance running}
   }}

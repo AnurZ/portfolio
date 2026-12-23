@@ -311,7 +311,7 @@
   const LINKS = {
     cv: "cv/Anur-Zjakic-CV.pdf",
     github: "https://github.com/AnurZ",
-    linkedin: "https://www.linkedin.com/in/anur-zjaki%C4%87-0169a5309",
+    linkedin: "https://www.linkedin.com/in/anurz",
     email: "mailto:anur.zjakic.dev@gmail.com?subject=Junior%20developer%20role",
   };
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
